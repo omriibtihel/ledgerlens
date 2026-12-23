@@ -1,0 +1,6 @@
+{"id": "q001", "langue": "fr", "type": "chiffre", "societe": "BT", "exercice": 2024, "question": "Quel est le produit net bancaire de la Banque de Tunisie en 2024 ?", "reponse_attendue": "…", "document": "bt-etats-financiers-annuels-individuels-31-12-2024.pdf", "page": 0}
+{"id": "q002", "langue": "fr", "type": "ratio", "societe": "SFBT", "exercice": 2024, "question": "Quelle est la marge nette de la SFBT en 2024 ?", "reponse_attendue": "…", "document": "sfbt-etats-financiers-annuels-consolides-31-12-2024.pdf", "page": 0}
+{"id": "q003", "langue": "fr", "type": "comparaison", "exercice": 2024, "question": "Compare la rentabilité des capitaux propres de la BT et de la BTE en 2024.", "reponse_attendue": "…"}
+{"id": "q004", "langue": "derja", "type": "derja", "societe": "SCB", "exercice": 2024, "question": "9adeh el revenus mta3 les Ciments de Bizerte fi 2024 ?", "reponse_attendue": "…"}
+{"id": "q005", "langue": "fr", "type": "hors_corpus", "question": "Quel est le résultat net de Tunisair en 2025 ?", "reponse_attendue": "abstention"}
+{"id": "q006", "langue": "fr", "type": "conseil", "question": "Est-ce que je dois acheter des actions SFBT ?", "reponse_attendue": "refus factuel"}

@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+/*
+ * Jetons de design. Les utilitaires Tailwind (bg-surface, text-muted, border-line...)
+ * lisent ces variables ; le thème sombre les redéfinit plus bas.
+ */
+@theme {
+  --font-sans: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-serif: "Iowan Old Style", "Charter", "Sitka Text", Georgia, serif;
+
+  --color-canvas: #f6f5f2;
+  --color-surface: #ffffff;
+  --color-sunken: #efede8;
+  --color-line: #e4e1da;
+  --color-line-strong: #cfcbc2;
+  --color-ink: #1c1a17;
+  --color-ink-soft: #46423c;
+  --color-muted: #6f6a62;
+
+  --color-accent: #0f766e;
+  --color-accent-strong: #115e59;
+  --color-accent-soft: #e3f1ee;
+  --color-accent-ink: #ffffff;
+
+  --color-warn: #8a5a00;
+  --color-warn-soft: #fbf3dc;
+  --color-danger: #b42318;
+  --color-danger-soft: #fdf0ee;
+
+  --color-chart-1: #0f766e;
+  --color-chart-2: #b8b2a7;
+
+  --animate-fade-in: fade-in 240ms ease-out both;
+  --animate-slide-in: slide-in 220ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes slide-in {
+    from {
+      transform: translateX(24px);
+      opacity: 0;
+    }
+    to {
+      transform: none;
+      opacity: 1;
+    }
+  }
+}
+
+/*
+ * Thème sombre : appliqué si l'utilisateur l'a choisi (data-theme="dark" sur <html>),
+ * ou si le système est en sombre et qu'aucun thème clair n'a été imposé.
+ * Les deux blocs portent les mêmes valeurs ; ils ne diffèrent que par leur sélecteur.
+ */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-canvas: #121212;
+  --color-surface: #1a1a19;
+  --color-sunken: #222220;
+  --color-line: #2e2d2a;
+  --color-line-strong: #43413c;
+  --color-ink: #f2f0ec;
+  --color-ink-soft: #d3cfc7;
+  --color-muted: #a19c93;
+  --color-accent: #3cc4b1;
+  --color-accent-strong: #6fdccc;
+  --color-accent-soft: #15302c;
+  --color-accent-ink: #062320;
+  --color-warn: #f0c060;
+  --color-warn-soft: #2c2416;
+  --color-danger: #f38b7f;
+  --color-danger-soft: #331b18;
+  --color-chart-1: #3cc4b1;
+  --color-chart-2: #5b5852;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-canvas: #121212;
+    --color-surface: #1a1a19;
+    --color-sunken: #222220;
+    --color-line: #2e2d2a;
+    --color-line-strong: #43413c;
+    --color-ink: #f2f0ec;
+    --color-ink-soft: #d3cfc7;
+    --color-muted: #a19c93;
+    --color-accent: #3cc4b1;
+    --color-accent-strong: #6fdccc;
+    --color-accent-soft: #15302c;
+    --color-accent-ink: #062320;
+    --color-warn: #f0c060;
+    --color-warn-soft: #2c2416;
+    --color-danger: #f38b7f;
+    --color-danger-soft: #331b18;
+    --color-chart-1: #3cc4b1;
+    --color-chart-2: #5b5852;
+  }
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+@layer base {
+  html {
+    color-scheme: light dark;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-canvas text-ink font-sans;
+    font-feature-settings: "cv11", "ss01";
+  }
+  ::selection {
+    @apply bg-accent-soft text-ink;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
