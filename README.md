@@ -1,5 +1,13 @@
 # LedgerLens
 
+[![CI](https://github.com/omriibtihel/ledgerlens/actions/workflows/ci.yml/badge.svg)](https://github.com/omriibtihel/ledgerlens/actions/workflows/ci.yml)
+[![Démo en ligne](https://github.com/omriibtihel/ledgerlens/actions/workflows/demo.yml/badge.svg)](https://omriibtihel.github.io/ledgerlens/)
+![Python](https://img.shields.io/badge/Python-FastAPI-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-React-3178C6?logo=typescript&logoColor=white)
+[![Licence MIT](https://img.shields.io/badge/licence-MIT-informational)](LICENSE)
+
+**[▶ Essayer la démo en ligne](https://omriibtihel.github.io/ledgerlens/)** : sociétés fictives, réponses enregistrées depuis l'API réelle, sans installation.
+
 Assistant IA qui lit les états financiers publiés par les sociétés cotées à la Bourse de Tunis (BVMT) et répond aux questions sur leurs chiffres, en français, en arabe ou en derja. Chaque chiffre renvoie à la page du document dont il vient, et chaque ratio est calculé par du code, pas par le modèle de langage.
 
 > LedgerLens décrit des chiffres publiés. Il ne donne aucun conseil d'investissement.
@@ -13,7 +21,7 @@ Assistant IA qui lit les états financiers publiés par les sociétés cotées �
 | --- | --- | --- |
 | ![Panneau Source : document, page, valeur imprimée, échelle, méthode, base](docs/screenshots/assistant-source.png) | ![Fiche société : chiffres clés N et N-1, graphique, ratios](docs/screenshots/societe-alpha.png) | ![Comparaison d'un ratio entre sociétés](docs/screenshots/comparer.png) |
 
-**Démo en ligne** : l'interface tourne aussi sans back-end, sur des réponses enregistrées depuis l'API réelle (sociétés fictives). Elle est publiée sur GitHub Pages par [.github/workflows/demo.yml](.github/workflows/demo.yml) ; voir [frontend/README.md](frontend/README.md#démo-en-ligne).
+**Démo en ligne** : [omriibtihel.github.io/ledgerlens](https://omriibtihel.github.io/ledgerlens/). L'interface y tourne sans back-end, sur des réponses enregistrées depuis l'API réelle (sociétés fictives) ; seules les questions proposées ont une réponse. Elle est publiée sur GitHub Pages à chaque push par [.github/workflows/demo.yml](.github/workflows/demo.yml) ; voir [frontend/README.md](frontend/README.md#démo-en-ligne). La page [Méthode](https://omriibtihel.github.io/ledgerlens/methode) explique la démarche en cinq minutes.
 
 ## Ce que fait le projet
 

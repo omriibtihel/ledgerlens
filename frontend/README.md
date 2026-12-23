@@ -53,6 +53,8 @@ Thème clair, sombre ou celui du système, mémorisé et appliqué avant le prem
 
 ## Démo en ligne
 
+En ligne : **https://omriibtihel.github.io/ledgerlens/**
+
 `npm run build:demo` produit une version qui tourne **sans back-end** : `fetch` y est remplacé par une fonction qui rejoue des réponses enregistrées depuis l'API réelle (`src/demo/`). Le flux SSE est rejoué avec ses délais d'origine. Le reste du code (client, lecteur SSE, composants) est celui de la version connectée. Un bandeau signale le mode démo, et une question non enregistrée reçoit une réponse qui explique la limite.
 
 - **Enregistrer** : lancer l'API sur la base de démonstration (sociétés fictives ALPHA et BEX), puis `npm run record-demo`. Le script refuse une autre base, sauf avec `--force`, pour que la démo publique ne montre que des données fictives. `npm run record-demo -- --only "Question ?"` réenregistre une seule question. Les réponses sont de vraies sorties du modèle : relisez-les avant de publier.
