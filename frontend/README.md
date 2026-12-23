@@ -11,7 +11,7 @@ React 19, TypeScript strict, Vite, Tailwind CSS 4, TanStack Query, React Router,
 
 ## Lancer
 
-Node.js 20 ou plus. L'API doit tourner sur `http://127.0.0.1:8000` (voir le README à la racine) :
+Node.js 22.22 ou plus (24 recommandé), requis par Vitest, jsdom et React Router. L'API doit tourner sur `http://127.0.0.1:8000` (voir le README à la racine) :
 
 ```powershell
 python scripts/seed_demo.py

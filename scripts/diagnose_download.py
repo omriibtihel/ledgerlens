@@ -20,6 +20,9 @@ import httpx
 
 _SPEC = importlib.util.spec_from_file_location("download_script", Path(__file__).with_name("download.py"))
 download_script = importlib.util.module_from_spec(_SPEC)
+# Inscrit avant exécution : les dataclasses du script cherchent leur module dans sys.modules
+# (sinon AttributeError jusqu'à Python 3.13).
+sys.modules[_SPEC.name] = download_script
 _SPEC.loader.exec_module(download_script)
 
 
